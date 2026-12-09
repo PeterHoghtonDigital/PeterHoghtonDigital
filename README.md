@@ -37,7 +37,6 @@ Specialized Tuition:
 <li>Bespoke Training & Upskilling</li>
 </ul>
 
-<br><br>
 <p align="center"> 
   <a href="mailto:peterhoghtondigital@gmail.com">Email</a> | 
   <a href="https://www.linkedin.com/in/peter-hoghton/">LinkedIn</a>
