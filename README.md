@@ -2,24 +2,44 @@
   <img src="logo_Blue%20on%20Light.png">
 </div>
 <br>
-I am a Software Engineer specializing in C++ and Unreal Engine, with a focus on real-time applications and immersive experiences. I provide freelance engineering, technical consulting, and specialized tuition services for studios, teams, and individuals.
-
-<br>My professional experience spans the games industry, academia, and research. I have previously worked as a Gameplay Engineer at Ubisoft, contributed to research and government projects, and taught at the tertiary level.
-
-My services include:
-
-★ <b>Software Engineering:</b> System Design, C++ Programming, Blueprint Scripting, Performance Optimization, Debugging.
-
-★ <b>Technical Consulting:</b> Feasibility Studies, Technical Roadmaps, Architectural Oversight, Workflow Optimization, Code Reviews.
-
-★ <b>Specialized Tuition:</b> Resume & Portfolio Reviews, Practice Interviews, Time Management Techniques, Communication & Networking, Bespoke Training & Upskilling.
-
-I am currently available for freelance engagements and remain open to impactful full-time roles.
+Software engineer and game development professional with experience developing and optimising gameplay systems in C++ for commercial video games. Experienced in debugging complex systems, performance profiling, online gameplay logic and working with proprietary and commercial game engines. Combines AAA engineering experience with a background in higher education, technical research and mentoring.
+<br><br>
+Available now for freelance engagements!
 <br><br>
 
+Software Engineering:
+
+<ul>
+<li>System Design</li>
+<li>C++ Programming</li>
+<li>Blueprint Scripting</li>
+<li>Performance Optimization</li>
+<li>Debugging</li>
+</ul>
+
+Technical Consulting: 
+
+<ul>
+<li>Feasibility Studies</li>
+<li>Technical Roadmaps</li>
+<li>Architectural Oversight</li>
+<li>Workflow Optimization</li>
+<li>Code Reviews</li>
+</ul>
+
+Specialized Tuition: 
+
+<ul>
+<li>Resume & Portfolio Reviews</li>
+<li>Practice Interviews</li>
+<li>Time Management Techniques</li>
+<li>Communication & Networking</li>
+<li>Bespoke Training & Upskilling</li>
+</ul>
+
+<br><br>
 <p align="center"> 
   <a href="mailto:peterhoghtondigital@gmail.com">Email</a> | 
-  <a href="https://www.linkedin.com/in/peter-hoghton/">LinkedIn</a> | 
-  <a href="https://www.youtube.com/@PeterHoghtonDigital">YouTube</a>
+  <a href="https://www.linkedin.com/in/peter-hoghton/">LinkedIn</a>
   <br><br>You can support my work, or buy me a coffee, via <a href="https://www.paypal.com/paypalme/PeterHoghtonDigital">PayPal</a>.
 </p>
